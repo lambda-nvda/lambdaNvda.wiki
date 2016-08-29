@@ -37,7 +37,7 @@ Per quello che riguarda il braille:
 * Marca in braille in modo corretto quando il testo viene selezionato.
 
 ##Installazione
-Per installare l'Addon, con NVDA attivato portarsi in "Releases" quindi all'intestazione Downloads. Il primo file scaricabile si chiama "lambda.nvda-addon". Scaricarlo ed aprirlo. NVDA procederà all'installazione del componente aggiuntivo in modo automatico.
+Per installare l'Addon, con NVDA attivato [vai alle Releases usando questo link](https://github.com/albzan/lambda-nvda/releases/), quindi all'intestazione Downloads. Il primo file scaricabile si chiama "lambda.nvda-addon". Scaricarlo ed aprirlo. NVDA procederà all'installazione del componente aggiuntivo in modo automatico.
 
 ##Consigli post l'installazione
 L'addon crea un profilo di NVDA chiamato "lambda" associato all'applicativo di Lambda. Il profilo imposta correttamente la tabella braille personalizzata e si assicura che il braille insegua il focus.
