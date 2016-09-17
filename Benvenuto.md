@@ -46,10 +46,23 @@ Per evitare questo, dopo ogni installazione o aggiornamento dell'addon di NVDA p
 
 Se si preferisce è possibile procedere manualmente, in questo caso consultare le note di rilascio per capire come modificare il file profilo "lambda.ini".
 
-
-
 La rimozione del profilo può essere utile anche nel caso di problemi legati alla configurazione di NVDA con LAMBDA.
 Se si nota, dopo un certo periodo, che NVDA non funziona più correttamente con LAMBDA, provare a rimuovere il profilo "lambda" dalla lista dei profili. In questo modo l'addon si preoccuperà di creare un nuovo profilo con i parametri configurati nel modo corretto e l'utente non dovrà preoccuparsi di modificare manualmente i file di configurazione.
+
+Ogni volta che LAMBDA viene avviato e l'addon non trova un profilo chiamato "lambda", un nuovo profilo verrà creato automaticamente con la configurazione seguente:
+
+```
+filename : userData\profiles\lambda.ini :
+
+[braille]
+	readByParagraph = False
+	tetherTo = focus
+	translationTable = path-to-the-addon-brailleTable-dir\tableName
+
+[lambda]
+	brailleFlatMode = True
+
+```
 
 #Autore e collaboratori:
 * Autore: Alberto Zanella - lapostadi[mionome]@gmail.com
