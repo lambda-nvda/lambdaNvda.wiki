@@ -64,6 +64,11 @@ filename : userData\profiles\lambda.ini :
 
 ```
 
+dove:
+
+* path-to-the-addon-brailleTable-dir : rappresenta il path assoluto alla sottodirectorydirectory brailleTables presente all'interno della directory appModules dell'addon;
+* tableName : è la tabella braille che di default è impostata a seconda della lingua usata nell'interfaccia di NVDA.
+
 #Autore e collaboratori:
 * Autore: Alberto Zanella - lapostadi[mionome]@gmail.com
 * Iván Novegil
